@@ -1,0 +1,131 @@
+---
+layout: default
+title: Request a feature or report a bug
+description: Tell us what would make Patterns more useful for you, or let us know when something isn't working.
+permalink: /feedback/
+---
+<section class="wrap prose-page">
+  <header class="page-head">
+    <p class="eyebrow">Feedback</p>
+    <h1>Help shape Patterns</h1>
+    <p class="lead">Patterns has no account and no analytics, so we can't see how it's used. What you tell us here is the only way we learn what's working, what's missing and what's getting in the way. Every message is read.</p>
+  </header>
+
+  <div class="feedback-layout">
+    <form class="feedback-form" id="feedback-form" novalidate>
+      <fieldset class="segmented">
+        <legend>What would you like to do?</legend>
+        <label>
+          <input type="radio" name="kind" value="feature" checked>
+          <span><strong>Request a feature</strong><small>An idea or something you'd like to see</small></span>
+        </label>
+        <label>
+          <input type="radio" name="kind" value="bug">
+          <span><strong>Report a bug</strong><small>Something isn't working as expected</small></span>
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="fb-title">Short summary</label>
+        <input id="fb-title" name="title" type="text" required maxlength="120"
+               data-feature-placeholder="e.g. A reminder to check in each evening"
+               data-bug-placeholder="e.g. The calendar jumps back a month after logging"
+               placeholder="e.g. A reminder to check in each evening">
+      </div>
+
+      <div class="field">
+        <label for="fb-details" data-feature-label="What would it help you with?" data-bug-label="What happened?">What would it help you with?</label>
+        <textarea id="fb-details" name="details" rows="6" required
+                  data-feature-placeholder="Tell us a little about what you're trying to do. The 'why' helps us more than the 'how'."
+                  data-bug-placeholder="What did you expect, and what happened instead?"
+                  placeholder="Tell us a little about what you're trying to do. The 'why' helps us more than the 'how'."></textarea>
+      </div>
+
+      <div class="bug-only" hidden>
+        <div class="field">
+          <label for="fb-steps">Steps to make it happen again <span class="optional">(if you know them)</span></label>
+          <textarea id="fb-steps" name="steps" rows="4" placeholder="1. Open Calendar&#10;2. Tap +&#10;3. …"></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="fb-ios">iOS version <span class="optional">(optional)</span></label>
+            <input id="fb-ios" name="ios" type="text" placeholder="e.g. iOS 26.1">
+          </div>
+          <div class="field">
+            <label for="fb-device">iPhone model <span class="optional">(optional)</span></label>
+            <input id="fb-device" name="device" type="text" placeholder="e.g. iPhone 15">
+          </div>
+        </div>
+      </div>
+
+      <p class="form-error" id="fb-error" role="alert" hidden>Please add a short summary and a few words of detail.</p>
+
+      <button class="button button-primary" type="submit">Write the email</button>
+      <p class="form-hint">This opens your email app with everything filled in, so you can check it before sending. Nothing is sent from this page.</p>
+    </form>
+
+    <aside class="feedback-aside">
+      <div class="note">
+        <h2>Please keep your journal private</h2>
+        <p>You never need to share what you've logged to report a problem. Describe it in general terms, like "a tracker with a choice detail", rather than your actual entries. If a screenshot would help, feel free to blur anything personal first.</p>
+      </div>
+      <div class="note">
+        <h2>What happens next</h2>
+        <p>We read every message and reply when we can. Feature ideas are collected and weighed together, so even if something doesn't arrive straight away, it still counts.</p>
+      </div>
+      <div class="note">
+        <h2>Prefer plain email?</h2>
+        <p>Write to <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> any time.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<script>
+(function () {
+  var form = document.getElementById('feedback-form');
+  var bugOnly = form.querySelector('.bug-only');
+  var error = document.getElementById('fb-error');
+  var email = {{ site.contact_email | jsonify }};
+
+  function kind() { return form.querySelector('input[name="kind"]:checked').value; }
+
+  function applyKind() {
+    var k = kind();
+    bugOnly.hidden = k !== 'bug';
+    form.querySelectorAll('[data-' + k + '-placeholder]').forEach(function (el) {
+      el.placeholder = el.getAttribute('data-' + k + '-placeholder');
+    });
+    form.querySelectorAll('[data-' + k + '-label]').forEach(function (el) {
+      el.textContent = el.getAttribute('data-' + k + '-label');
+    });
+  }
+
+  form.querySelectorAll('input[name="kind"]').forEach(function (r) { r.addEventListener('change', applyKind); });
+  function applyHash() {
+    if (location.hash === '#bug') { form.querySelector('input[value="bug"]').checked = true; }
+    applyKind();
+  }
+  window.addEventListener('hashchange', applyHash);
+  applyHash();
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (name) { return (form.elements[name].value || '').trim(); };
+    if (!v('title') || !v('details')) { error.hidden = false; return; }
+    error.hidden = true;
+
+    var isBug = kind() === 'bug';
+    var lines = [isBug ? 'What happened:' : 'What it would help with:', v('details'), ''];
+    if (isBug) {
+      if (v('steps')) lines.push('Steps:', v('steps'), '');
+      if (v('ios')) lines.push('iOS version: ' + v('ios'));
+      if (v('device')) lines.push('iPhone: ' + v('device'));
+    }
+    var subject = (isBug ? '[Bug] ' : '[Feature] ') + v('title');
+    location.href = 'mailto:' + email +
+      '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(lines.join('\n').trim() + '\n');
+  });
+})();
+</script>

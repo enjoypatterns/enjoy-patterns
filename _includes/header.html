@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/app-icon.jpg' | relative_url }}" alt="" width="36" height="36">
+      <span>Patterns</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ '/#features' | relative_url }}">Features</a>
+      <a href="{{ '/uses/' | relative_url }}" {% if page.url contains '/uses/' %}aria-current="page"{% endif %}>How people use it</a>
+      <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog/' %}aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/feedback/' | relative_url }}" {% if page.url == '/feedback/' %}aria-current="page"{% endif %}>Feedback</a>
+      <a class="nav-privacy" href="{{ '/privacy/' | relative_url }}" {% if page.url == '/privacy/' %}aria-current="page"{% endif %}>Privacy</a>
+      <a class="nav-cta" href="{{ site.app_store_url }}">Get the app</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,37 @@
+title: Patterns
+tagline: Notice what shapes your days
+description: >-
+  Patterns is a private journal for iPhone. Log how you feel and what you do,
+  and gently discover what tends to go together. Encrypted, offline, and yours alone.
+url: https://enjoypatterns.com
+baseurl: ""
+lang: en-GB
+
+# Replace with the real App Store link once the app is live.
+app_store_url: "#download"
+contact_email: hello@enjoypatterns.com
+
+permalink: /blog/:year/:month/:title/
+
+collections:
+  uses:
+    output: true
+    permalink: /uses/:name/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: uses }
+    values: { layout: use }
+  - scope: { path: "" }
+    values: { layout: page }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

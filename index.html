@@ -1,0 +1,266 @@
+---
+layout: default
+title: Notice what shapes your days
+description: A private journal for iPhone. Log how you feel and what you do, and gently discover what tends to go together. Encrypted, offline, and yours alone.
+---
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">A private journal for iPhone</p>
+      <h1>Notice what <em>shapes</em> your days.</h1>
+      <p class="lead">Log how you feel and what you do, a little at a time. Patterns quietly looks for what tends to go together, so the things you half-suspected become a little clearer.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="{{ site.app_store_url }}">Download on the App Store</a>
+        <a class="button button-ghost" href="{{ '/uses/' | relative_url }}">See how people use it</a>
+      </div>
+      <p class="hero-note">No account. No cloud. Your journal is encrypted and stays on your iPhone.</p>
+    </div>
+    <div class="hero-art">
+      <img class="enso" src="{{ '/assets/img/enso-wide.jpg' | relative_url }}" alt="A soft watercolour circle in sage, rose and peach, the Patterns logo" width="1200" height="655">
+      <div class="insight-card" role="note" aria-label="Example insight">
+        <span class="label">A pattern Patterns noticed</span>
+        <p>Headaches were logged more often <strong>the day after</strong> nights with under 6 hours of sleep.</p>
+        <div class="chips">
+          <span class="chip" style="--dot:#e0919f">Headache</span>
+          <span class="chip" style="--dot:#4f6470">Sleep</span>
+          <span class="chip" style="--dot:#7f9c86">next day</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Small notes, in your own words. Over time, a clearer picture.</h2>
+      <p>There's no right way to use Patterns. Log when you remember, skip the days you don't. It's here to help, not to keep score.</p>
+    </div>
+    <div class="steps">
+      <div class="step" style="--dot:#c9d8cc">
+        <h3>Choose what matters to you</h3>
+        <p>Make a tracker for anything: a feeling, a symptom, a habit, a medication, a walk. Give it the details that are useful, like a 1–10 scale, a choice, a duration or a place.</p>
+      </div>
+      <div class="step" style="--dot:#f6dde0">
+        <h3>Log it on the calendar</h3>
+        <p>Tap + and add a note in a few seconds. Each thing you log becomes a small coloured dot on that day, so a month tells its own story at a glance.</p>
+      </div>
+      <div class="step" style="--dot:#f2cdb0">
+        <h3>Let the patterns surface</h3>
+        <p>Insights checks what tends to happen together, the next day, or on certain weekdays and times, and only shows links that are unlikely to be chance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">The calendar</p>
+        <h2>A month you can read at a glance</h2>
+        <p class="lead">Every tracker has its own colour and icon. Busy days, quiet weeks, the stretch where things felt heavy: you'll see them without having to remember them.</p>
+        <ul class="check-list">
+          <li>Log something now, or pick a day first to add it there</li>
+          <li>Add photos, videos or files to any entry, each one encrypted</li>
+          <li>Filter chips let you focus on just the trackers you want to see</li>
+          <li>With Health or Weather on, each day gets an <em>Auto-tracked</em> card</li>
+        </ul>
+      </div>
+      <div class="calendar-mock" aria-hidden="true">
+        <div class="month">October</div>
+        <div class="grid">
+          {% assign dows = "M,T,W,T,F,S,S" | split: "," %}
+          {% for d in dows %}<div class="dow">{{ d }}</div>{% endfor %}
+          {% for i in (1..28) %}
+            {% assign m3 = i | modulo: 3 %}{% assign m4 = i | modulo: 4 %}{% assign m5 = i | modulo: 5 %}{% assign m7 = i | modulo: 7 %}
+            <div class="day{% if i == 24 %} today{% endif %}">{{ i }}
+              <span class="dots">
+                {% if m3 != 0 %}<i class="d-sage"></i>{% endif %}
+                {% if m4 == 1 or m7 == 0 %}<i class="d-rose"></i>{% endif %}
+                {% if m5 == 2 %}<i class="d-peach"></i>{% endif %}
+                {% if m4 == 0 %}<i class="d-slate"></i>{% endif %}
+              </span>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Insights</p>
+      <h2>Gentle explanations, not judgements</h2>
+      <p>Patterns explains what it finds in plain language, and you can tap any pattern to see it charted. It's careful, too: it accounts for how many things it checks, so a bigger journal doesn't fill up with coincidences.</p>
+    </div>
+    <div class="features">
+      <div class="feature" style="--dot:#e0919f">
+        <h3>Patterns</h3>
+        <p>Same-day and next-day links, numbers that move together, trends, and weekday or time-of-day peaks, each described in a sentence.</p>
+      </div>
+      <div class="feature" style="--dot:#7f9c86">
+        <h3>Timeline</h3>
+        <p>Every entry as a dot on its tracker's row. Bigger dots mean higher intensity, so heavier days stand out softly.</p>
+      </div>
+      <div class="feature" style="--dot:#e7b48c">
+        <h3>How often</h3>
+        <p>Counts per day, week or month, stacked by tracker. Useful for seeing whether something is becoming more or less frequent.</p>
+      </div>
+      <div class="feature" style="--dot:#4f6470">
+        <h3>Trend</h3>
+        <p>Any number or count over time, with a moving average and simple summary statistics.</p>
+      </div>
+      <div class="feature" style="--dot:#b79ac8">
+        <h3>Compare &amp; before/after</h3>
+        <p>Put two things side by side, or pick a day (like starting a new medication) and see how things looked on each side.</p>
+      </div>
+      <div class="feature" style="--dot:#8fb8c9">
+        <h3>When it happens</h3>
+        <p>A weekday-by-time-of-day heatmap, for the things that seem to arrive on Sunday evenings or Monday mornings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section privacy-band" id="privacy">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="color:inherit;opacity:.75">Privacy</p>
+      <h2>What you write here is yours</h2>
+      <p>The things people track are often the most personal things in their lives. Patterns was built around that from the very first line of code.</p>
+    </div>
+    <div class="features">
+      <div class="feature" style="--dot:#f2cdb0">
+        <h3>Encrypted on your iPhone</h3>
+        <p>Every tracker, entry and attachment is encrypted with AES-256. There's no server and no account, so there's nothing for us to see.</p>
+      </div>
+      <div class="feature" style="--dot:#e0919f">
+        <h3>Every connection starts off</h3>
+        <p>Health, Weather, Siri, Maps and Apple Intelligence are optional and off until you turn them on, each with a clear page explaining what's shared.</p>
+      </div>
+      <div class="feature" style="--dot:#9db5a2">
+        <h3>A record of every use</h3>
+        <p>An activity log, kept inside your encrypted journal, shows every time a connection was used. Add a password or Face ID lock whenever you like.</p>
+      </div>
+    </div>
+    <p style="margin-top:28px"><a href="{{ '/privacy/' | relative_url }}">Read how privacy works in Patterns &rarr;</a></p>
+  </div>
+</section>
+
+<section class="section" id="uses">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How people use Patterns</p>
+      <h2>One app, many quiet questions</h2>
+      <p>Some people come with something specific in mind, like migraines or sleep. Others just want to understand themselves a little better. Here are a few ideas to start from.</p>
+    </div>
+    <div class="use-grid">
+      {% assign featured = site.uses | sort: "order" %}
+      {% for u in featured limit: 6 %}
+      <a class="use-card" href="{{ u.url | relative_url }}" style="--dot: {{ u.color }}">
+        <span class="use-dot"></span>
+        <h3>{{ u.title }}</h3>
+        <p>{{ u.summary }}</p>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="center"><a class="button button-ghost" href="{{ '/uses/' | relative_url }}">See all {{ site.uses | size }} ideas</a></p>
+  </div>
+</section>
+
+<section class="section section-alt" id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Pricing</p>
+      <h2>Simple, and fair</h2>
+      <p>Patterns has no ads and doesn't sell anything about you, so it's supported by the people who use it. Every plan includes every feature.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Monthly</h3>
+        <div class="price">£1.99 <small>/ month</small></div>
+        <p>Cancel anytime.</p>
+      </div>
+      <div class="plan featured">
+        <span class="tag">1 week free</span>
+        <h3>Yearly</h3>
+        <div class="price">£14.99 <small>/ year</small></div>
+        <p>Try everything for a week first. Cancel anytime before the trial ends and you won't be charged.</p>
+      </div>
+      <div class="plan">
+        <h3>Lifetime</h3>
+        <div class="price">£29.99 <small>once</small></div>
+        <p>One payment, yours for good. No subscription.</p>
+      </div>
+    </div>
+    <p class="fine">Prices are shown in pounds; the App Store shows the price for your country. If a plan ever ends, your journal is never deleted: you can still read and export everything.</p>
+  </div>
+</section>
+
+<section class="section" id="blog">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">From the blog</p>
+      <h2>Notes on noticing</h2>
+    </div>
+    <div class="use-grid">
+      {% for post in site.posts limit: 3 %}
+      <a class="use-card" href="{{ post.url | relative_url }}" style="--dot:#e7b48c">
+        <time class="eyebrow" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.lead }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2>Things people often ask</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Do I need to log every day?</summary>
+        <p>Not at all. Patterns works with whatever you give it. Missed days are simply missed days, and there are no streaks to break. More entries help it notice more, but a few honest notes are worth more than many forced ones.</p>
+      </details>
+      <details>
+        <summary>Can anyone else read my journal?</summary>
+        <p>No. Your journal is encrypted on your iPhone and there is no server or account. You can add a password or a Face ID / Touch ID lock, and the app hides its contents in the app switcher.</p>
+      </details>
+      <details>
+        <summary>What happens if I forget my password?</summary>
+        <p>If you set a password, it's the only key to your journal. There's no recovery, because we never have a copy. Choose one you'll remember, or keep it somewhere safe. Using Face ID alongside it helps too.</p>
+      </details>
+      <details>
+        <summary>Is Patterns a medical app?</summary>
+        <p>No. Patterns is a personal journal. It can help you notice things and bring clearer notes to a conversation with your doctor or therapist, but it doesn't diagnose or give medical advice.</p>
+      </details>
+      <details>
+        <summary>Does a pattern mean one thing causes another?</summary>
+        <p>Not necessarily. A pattern means two things tended to happen together more often than chance would suggest. It's a starting point for curiosity, not a conclusion. We wrote more about this <a href="{{ '/blog/' | relative_url }}">on the blog</a>.</p>
+      </details>
+      <details>
+        <summary>Can I move my journal to a new iPhone?</summary>
+        <p>Yes. Patterns can make an encrypted backup file that you keep wherever you like. It stays encrypted, and restoring it keeps the same protection your journal had.</p>
+      </details>
+      <details>
+        <summary>Can I try it before logging my own data?</summary>
+        <p>Yes. In Settings you can load demo data: four months of example entries with patterns already in them, so you can explore the charts first.</p>
+      </details>
+      <details>
+        <summary>I have an idea, or something isn't working. Where do I tell you?</summary>
+        <p>We'd love to hear it. You can <a href="{{ '/feedback/' | relative_url }}">request a feature</a> or <a href="{{ '/feedback/#bug' | relative_url }}">report a bug</a>, and every message is read.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% include download.html %}

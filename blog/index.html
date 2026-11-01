@@ -1,0 +1,22 @@
+---
+layout: default
+title: Blog
+description: Notes on noticing, privacy, and gentle self-tracking from the people who make Patterns.
+---
+<section class="wrap prose-page">
+  <header class="page-head">
+    <p class="eyebrow">Blog</p>
+    <h1>Notes on noticing</h1>
+    <p class="lead">Thoughts on gentle self-tracking, privacy, and making sense of the patterns in everyday life.</p>
+  </header>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.lead }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  <p style="margin-top:28px"><a href="{{ '/feed.xml' | relative_url }}">Subscribe via RSS</a></p>
+</section>

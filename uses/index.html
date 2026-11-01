@@ -1,0 +1,26 @@
+---
+layout: default
+title: How people use Patterns
+description: Ideas for using Patterns, from migraines and mood to medication, cycles, habits and caring for someone else.
+---
+<section class="wrap prose-page">
+  <header class="page-head">
+    <p class="eyebrow">How people use Patterns</p>
+    <h1>Ideas to start from</h1>
+    <p class="lead">Everyone's reasons are different. These are some of the ways people use Patterns, each with a simple starting setup. Borrow what helps, change what doesn't, and leave the rest.</p>
+  </header>
+  <div class="use-grid">
+    {% assign uses = site.uses | sort: "order" %}
+    {% for u in uses %}
+    <a class="use-card" href="{{ u.url | relative_url }}" style="--dot: {{ u.color }}">
+      <span class="use-dot"></span>
+      <h3>{{ u.title }}</h3>
+      <p>{{ u.summary }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="note" style="margin-top:40px;max-width:700px">
+    <strong>Using Patterns in a way we haven't thought of?</strong> We'd love to hear about it. <a href="mailto:{{ site.contact_email }}">Write to us</a>. We only share stories with permission, and never anything identifying.
+  </div>
+</section>
+{% include download.html %}

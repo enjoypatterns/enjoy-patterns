@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="{{ '/assets/img/app-icon.jpg' | relative_url }}" alt="" width="40" height="40">
+      <div>
+        <strong>Patterns</strong>
+        <p>A quiet place to notice what shapes your days.</p>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="{{ '/uses/' | relative_url }}">How people use it</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/feedback/' | relative_url }}">Request a feature</a>
+      <a href="{{ '/feedback/#bug' | relative_url }}">Report a bug</a>
+      <a href="mailto:{{ site.contact_email }}">Say hello</a>
+    </nav>
+  </div>
+  <div class="wrap footer-note">
+    <p>Patterns is a personal journal, not a medical device. It can help you notice things worth talking about with someone you trust, including your doctor.</p>
+    <p>&copy; {{ 'now' | date: '%Y' }} Patterns</p>
+  </div>
+</footer>

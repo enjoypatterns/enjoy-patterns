@@ -33,3 +33,5 @@ Patterns checks for **next-day** links as well as same-day ones, up to three day
 After a few weeks, Insights may show something like *"Headache was logged more often the day after Pressure change was low."* Tap it to see the chart. If nothing shows up yet, that's useful too: it means none of the links were strong enough to rule out chance.
 
 <p class="note">Patterns can help you bring clearer notes to an appointment, but it isn't a diagnosis. If your headaches change or worry you, please talk to a doctor.</p>
+
+For a step-by-step guide, read [how to keep a migraine trigger diary]({{ "/blog/2026/11/migraine-trigger-diary/" | relative_url }}).

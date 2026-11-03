@@ -10,6 +10,8 @@ lang: en-GB
 # Replace with the real App Store link once the app is live.
 app_store_url: "#download"
 contact_email: hello@enjoypatterns.com
+# Web3Forms access key for the feedback form. It is public by design: it can only deliver to contact_email.
+web3forms_key: 2868326c-0fa9-4b3d-bc5a-5e979698657a
 
 permalink: /blog/:year/:month/:title/
 

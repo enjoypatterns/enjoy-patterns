@@ -60,6 +60,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
@@ -402,3 +403,9 @@ h1 .use-dot { margin-right: 16px; position: relative; top: -4px; }
 .feedback-aside { display: grid; gap: 16px; }
 .feedback-aside h2 { font-size: 1.1rem; color: var(--ink); margin-bottom: .4em; }
 .feedback-aside p { margin: 0; }
+.feedback-form .trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.feedback-form .button:disabled { opacity: .6; cursor: progress; transform: none; }
+.feedback-done { text-align: left; }
+.feedback-done h2 { margin-bottom: .2em; }
+.feedback-done p { margin: 0; color: var(--ink-soft); }
+.feedback-done:focus { outline: none; }

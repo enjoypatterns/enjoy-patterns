@@ -36,6 +36,10 @@ An activity log, stored inside your encrypted journal, records every time a conn
 
 Subscriptions and the lifetime purchase are handled by Apple through the App Store. We don't receive your payment details. If a plan ends, your journal is never deleted: you can still read and export everything.
 
+## Feedback from this website
+
+If you use the [feedback form](/feedback/), your message (and your email address, only if you add it) is delivered to us by [Web3Forms](https://web3forms.com/privacy), a form service, and then arrives in our inbox. It isn't connected to the app or your journal in any way. If you'd rather not use a third party, you can email us directly instead.
+
 ## Questions
 
 If anything here is unclear, please [write to us](mailto:{{ site.contact_email }}). We're happy to explain.

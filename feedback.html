@@ -8,74 +8,27 @@ permalink: /feedback/
   <header class="page-head">
     <p class="eyebrow">Feedback</p>
     <h1>Help shape Patterns</h1>
-    <p class="lead">Patterns has no account and no analytics, so we can't see how it's used. What you tell us here is the only way we learn what's working, what's missing and what's getting in the way. Every message is read.</p>
+    <p class="lead">Patterns has no account and no analytics, so we can't see how it's used. What you tell us is the only way we learn what's working, what's missing and what's getting in the way. Every message is read.</p>
   </header>
 
   <div class="feedback-layout">
-    <form class="feedback-form" id="feedback-form" novalidate>
-      <fieldset class="segmented">
-        <legend>What would you like to do?</legend>
-        <label>
-          <input type="radio" name="kind" value="feature" checked>
-          <span><strong>Request a feature</strong><small>An idea or something you'd like to see</small></span>
-        </label>
-        <label>
-          <input type="radio" name="kind" value="bug">
-          <span><strong>Report a bug</strong><small>Something isn't working as expected</small></span>
-        </label>
-      </fieldset>
+    <div class="feedback-form">
+      <p class="eyebrow">Write to us at</p>
+      <p class="feedback-email"><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
 
-      <div class="field">
-        <label for="fb-title">Short summary</label>
-        <input id="fb-title" name="title" type="text" required maxlength="120"
-               data-feature-placeholder="e.g. A reminder to check in each evening"
-               data-bug-placeholder="e.g. The calendar jumps back a month after logging"
-               placeholder="e.g. A reminder to check in each evening">
+      <div class="feedback-kind" id="feature">
+        <h2>Request a feature</h2>
+        <p>Tell us what you're trying to do and what would help. The "why" helps us more than the "how".</p>
       </div>
 
-      <div class="field">
-        <label for="fb-details" data-feature-label="What would it help you with?" data-bug-label="What happened?">What would it help you with?</label>
-        <textarea id="fb-details" name="details" rows="6" required
-                  data-feature-placeholder="Tell us a little about what you're trying to do. The 'why' helps us more than the 'how'."
-                  data-bug-placeholder="What did you expect, and what happened instead?"
-                  placeholder="Tell us a little about what you're trying to do. The 'why' helps us more than the 'how'."></textarea>
+      <div class="feedback-kind" id="bug">
+        <h2>Report a bug</h2>
+        <p>Tell us what you expected and what happened instead. If you can, add:</p>
+        <ul>
+          <li>the steps that make it happen again</li>
+          <li>your iOS version and iPhone model</li>
+        </ul>
       </div>
-
-      <div class="bug-only" hidden>
-        <div class="field">
-          <label for="fb-steps">Steps to make it happen again <span class="optional">(if you know them)</span></label>
-          <textarea id="fb-steps" name="steps" rows="4" placeholder="1. Open Calendar&#10;2. Tap +&#10;3. …"></textarea>
-        </div>
-        <div class="field-row">
-          <div class="field">
-            <label for="fb-ios">iOS version <span class="optional">(optional)</span></label>
-            <input id="fb-ios" name="ios" type="text" placeholder="e.g. iOS 26.1">
-          </div>
-          <div class="field">
-            <label for="fb-device">iPhone model <span class="optional">(optional)</span></label>
-            <input id="fb-device" name="device" type="text" placeholder="e.g. iPhone 15">
-          </div>
-        </div>
-      </div>
-
-      <div class="field">
-        <label for="fb-email">Your email <span class="optional">(optional, only if you'd like a reply)</span></label>
-        <input id="fb-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
-      </div>
-
-      <!-- Left empty by people; bots tend to fill it in. -->
-      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-      <p class="form-error" id="fb-error" role="alert" hidden>Please add a short summary and a few words of detail.</p>
-
-      <button class="button button-primary" type="submit" id="fb-send">Send</button>
-      <p class="form-hint">Your message is delivered to us by <a href="https://web3forms.com/privacy">Web3Forms</a>. Prefer your own email app? <a href="#" id="fb-mailto">Write it there instead</a>.</p>
-    </form>
-
-    <div class="feedback-form feedback-done" id="fb-done" hidden tabindex="-1">
-      <h2>Thank you</h2>
-      <p>Your message is on its way to us. We read every one, and if you left your email, we'll reply when we can.</p>
-      <p><a href="{{ '/feedback/' | relative_url }}" id="fb-again">Send another</a></p>
     </div>
 
     <aside class="feedback-aside">
@@ -87,112 +40,6 @@ permalink: /feedback/
         <h2>What happens next</h2>
         <p>We read every message and reply when we can. Feature ideas are collected and weighed together, so even if something doesn't arrive straight away, it still counts.</p>
       </div>
-      <div class="note">
-        <h2>Prefer plain email?</h2>
-        <p>Write to <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> any time.</p>
-      </div>
     </aside>
   </div>
 </section>
-
-<script>
-(function () {
-  var form = document.getElementById('feedback-form');
-  var bugOnly = form.querySelector('.bug-only');
-  var error = document.getElementById('fb-error');
-  var email = {{ site.contact_email | jsonify }};
-
-  function kind() { return form.querySelector('input[name="kind"]:checked').value; }
-
-  function applyKind() {
-    var k = kind();
-    bugOnly.hidden = k !== 'bug';
-    form.querySelectorAll('[data-' + k + '-placeholder]').forEach(function (el) {
-      el.placeholder = el.getAttribute('data-' + k + '-placeholder');
-    });
-    form.querySelectorAll('[data-' + k + '-label]').forEach(function (el) {
-      el.textContent = el.getAttribute('data-' + k + '-label');
-    });
-  }
-
-  form.querySelectorAll('input[name="kind"]').forEach(function (r) { r.addEventListener('change', applyKind); });
-  function applyHash() {
-    if (location.hash === '#bug') { form.querySelector('input[value="bug"]').checked = true; }
-    applyKind();
-  }
-  window.addEventListener('hashchange', applyHash);
-  applyHash();
-
-  var accessKey = {{ site.web3forms_key | jsonify }};
-  var send = document.getElementById('fb-send');
-  var done = document.getElementById('fb-done');
-  var v = function (name) { return (form.elements[name].value || '').trim(); };
-
-  // The same message for both the form service and the email-app fallback.
-  function compose() {
-    var isBug = kind() === 'bug';
-    var lines = [isBug ? 'What happened:' : 'What it would help with:', v('details'), ''];
-    if (isBug) {
-      if (v('steps')) lines.push('Steps:', v('steps'), '');
-      if (v('ios')) lines.push('iOS version: ' + v('ios'));
-      if (v('device')) lines.push('iPhone: ' + v('device'));
-    }
-    return {
-      subject: (isBug ? '[Bug] ' : '[Feature] ') + v('title'),
-      body: lines.join('\n').trim() + '\n'
-    };
-  }
-
-  function valid() {
-    var ok = v('title') && v('details');
-    error.textContent = 'Please add a short summary and a few words of detail.';
-    error.hidden = !!ok;
-    return ok;
-  }
-
-  document.getElementById('fb-mailto').addEventListener('click', function (e) {
-    e.preventDefault();
-    if (!valid()) return;
-    var m = compose();
-    location.href = 'mailto:' + email + '?subject=' + encodeURIComponent(m.subject) +
-      '&body=' + encodeURIComponent(m.body);
-  });
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (!valid()) return;
-    var m = compose();
-    var payload = {
-      access_key: accessKey,
-      subject: m.subject,
-      from_name: 'Patterns website',
-      message: m.body,
-      botcheck: form.elements.botcheck.checked
-    };
-    if (v('email')) { payload.email = v('email'); payload.replyto = v('email'); }
-
-    send.disabled = true;
-    send.textContent = 'Sending…';
-    fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(payload)
-    })
-      .then(function (r) { return r.json(); })
-      .then(function (res) {
-        if (!res.success) throw new Error(res.message || 'not sent');
-        form.hidden = true;
-        done.hidden = false;
-        done.focus();
-      })
-      .catch(function () {
-        error.textContent = "Sorry, that didn't send. Please try again in a moment, or use the email link below.";
-        error.hidden = false;
-      })
-      .finally(function () {
-        send.disabled = false;
-        send.textContent = 'Send';
-      });
-  });
-})();
-</script>

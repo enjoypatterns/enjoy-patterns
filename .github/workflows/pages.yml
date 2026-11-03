@@ -3,6 +3,9 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [main]
+  # Rebuild daily so posts dated in the future go live on their day.
+  schedule:
+    - cron: "0 7 * * *"
   workflow_dispatch:
 
 permissions:

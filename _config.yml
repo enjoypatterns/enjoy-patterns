@@ -6,6 +6,7 @@ description: >-
 url: https://enjoypatterns.com
 baseurl: ""
 lang: en-GB
+timezone: Europe/London
 
 # Replace with the real App Store link once the app is live.
 app_store_url: "#download"

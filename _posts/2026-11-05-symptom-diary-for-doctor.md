@@ -29,6 +29,8 @@ The best symptom diary is the one you'll still be keeping in six weeks. On hard 
 
 If you're tracking a few things, keep them separate. A list of clear choices, like "nausea", "dizziness" or "fatigue", is easier to look back on than paragraphs of free text.
 
+Some conditions need a more regular record. If you think you might have premenstrual dysphoric disorder (PMDD), for example, here's [how to track PMDD symptoms]({{ "/blog/2026/12/how-to-track-pmdd-symptoms/" | relative_url }}) day by day.
+
 ## Turn months of notes into one page
 
 Your doctor probably won't have time to read every entry. Before the appointment, try to sum it up:

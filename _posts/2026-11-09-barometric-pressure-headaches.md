@@ -38,7 +38,7 @@ If you find a link, it can help you plan: keeping water and medication close on 
 
 - **The Weather connection** (off until you turn it on) records daily high and low temperature, humidity, air pressure and **pressure change** for one location, rounded to about 1 km.
 - **Insights checks the same day and up to three days later**, so delayed effects can show up.
-- **It's careful about coincidences**, and only shows links unlikely to be chance.
-- **Your journal stays on your iPhone**, encrypted, with no account.
+- **It's careful about coincidences**, and leaves out most links that are likely to be chance.
+- **Your journal is private**: encrypted on your iPhone, with no account, and still encrypted if you turn on iCloud sync.
 
 For a fuller guide, read [how to keep a migraine trigger diary]({{ "/blog/2026/11/migraine-trigger-diary/" | relative_url }}), or see our [migraines and headaches]({{ "/uses/migraines/" | relative_url }}) setup.

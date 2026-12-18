@@ -40,7 +40,7 @@ Privacy matters, but so does usefulness. A good mood journal also lets you:
 
 [Patterns]({{ "/" | relative_url }}) is a private journal for iPhone with a built-in Feeling tracker.
 
-- **No account, no server.** Your journal is encrypted on your iPhone.
+- **No account, no server of ours.** Your journal is encrypted on your iPhone, and optional iCloud sync keeps it encrypted.
 - **14 starter feelings**, pleasant ones first, each checked for patterns on its own. You can edit them.
 - **Optional password or Face ID** lock, and a privacy cover in the app switcher.
 - **Insights** looks for what tends to go with each feeling: sleep, habits, weekdays, times of day.

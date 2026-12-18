@@ -10,8 +10,8 @@ Looking at that list, one thing became clear. A journal like this only works if 
 ## What we decided
 
 - **No account.** You don't sign up. There's no email, no username, nothing to link your journal to you.
-- **No server.** Patterns doesn't send your journal anywhere. Every tracker, entry and attachment is encrypted on your iPhone with AES-256.
-- **Everything optional starts off.** Health, Weather, Siri, Maps and Apple Intelligence can be useful, so they're there. But each is off until you turn it on, and each has its own page explaining exactly what it shares and with whom.
+- **No server of ours.** Patterns never sends your journal to us. Every tracker, entry and attachment is encrypted on your iPhone with AES-256. If you turn on iCloud sync, your journal is encrypted before it goes to your own private iCloud, so Apple can't read it either.
+- **Everything optional starts off.** Health, Weather, Siri, Maps, widgets and iCloud sync can be useful, so they're there. But each is off until you turn it on, and each has its own page explaining exactly what it shares and with whom.
 - **A record of every use.** An activity log, kept inside your encrypted journal, shows every time a connection was used.
 
 ## What that costs

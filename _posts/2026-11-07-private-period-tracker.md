@@ -43,8 +43,9 @@ None of this means period tracking is unsafe, or that you should stop. It means 
 
 [Patterns]({{ "/" | relative_url }}) is a private journal for iPhone that many people use alongside their cycle.
 
-- **No account and no server.** We never receive your journal.
-- **Encrypted on your iPhone** with AES-256, unlocked only on your device.
+- **No account and no server of ours.** We never receive your journal.
+- **Encrypted on your iPhone** with AES-256, and readable only on your own devices.
+- **iCloud sync is optional and off by default.** If you turn it on, your journal is encrypted before it's uploaded, so Apple stores only data it can't read.
 - **Optional Apple Health import.** If you turn it on, period days are copied read-only into your encrypted journal. You can delete imported data at any time.
 - **Erase everything** from Settings in one step.
 

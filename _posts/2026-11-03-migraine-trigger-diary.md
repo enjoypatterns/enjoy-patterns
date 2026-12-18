@@ -89,8 +89,8 @@ We built [Patterns]({{ "/" | relative_url }}) to do the slow, careful part of th
 - **It looks for delayed links.** Patterns checks what tends to come before your migraines on the same day *and* up to three days earlier, so a Tuesday night can be linked to a Wednesday migraine.
 - **It can track the weather for you.** With the optional Weather connection, it records daily air pressure and *pressure change*, so you don't have to.
 - **It can bring in sleep.** With Apple Health, sleep and other measures arrive automatically, which helps on days you don't feel like logging.
-- **It's careful about coincidences.** It only shows links that are unlikely to be chance, so you aren't sent chasing false leads.
-- **It stays on your iPhone.** No account, no server. Your diary is encrypted on your phone.
+- **It's careful about coincidences.** It leaves out most links that are likely to be chance, so you're sent chasing fewer false leads.
+- **It's private.** No account, no server of ours. Your diary is encrypted on your phone, and stays encrypted if you turn on iCloud sync.
 
 There's a ready-made starting setup on our page about [understanding migraines and headaches]({{ "/uses/migraines/" | relative_url }}).
 

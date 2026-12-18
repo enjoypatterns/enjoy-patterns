@@ -17,10 +17,10 @@ trackers:
 
 When you look after someone, you often become the one who has to remember everything: when the cough started, how many nights were broken, whether the dog has been eating.
 
-Patterns works just as well for these notes. Trackers can be about anyone or anything, and the calendar keeps it all in one place.
+Patterns works just as well for these notes. Add a person in Patterns, like your child or a parent, and their trackers are kept apart from yours. Calendar and Insights can show one person at a time, and a doctor report can cover just them.
 
 ## Ideas to try
 
-- Name trackers clearly, like "Sleep (Maya)" or "Dad: dizziness", if you're tracking for more than one person.
+- Add each person you look after, so their notes and patterns stay separate from yours. For a pet, a clearly named tracker like "Pet appetite" works well.
 - Attach photos of rashes or medication labels so you have them at hand.
 - Before an appointment, open **Timeline** to see the last few weeks at a glance.

@@ -61,7 +61,7 @@ Treat what you find as a question to explore with a professional, not a list of 
 
 - **Make a Meal tracker** with your own choices, and a Stomach tracker with a scale and symptom choices.
 - **Each choice is checked on its own**, so "dairy" and "spicy" can show up separately.
-- **Insights checks the same day and up to three days later**, and only shows links unlikely to be chance.
+- **Insights checks the same day and up to three days later**, and leaves out most links that are likely to be chance.
 - **Private.** Encrypted on your iPhone, no account.
 
 There's a ready-made setup on our [food and digestion]({{ "/uses/gut-and-food/" | relative_url }}) page.

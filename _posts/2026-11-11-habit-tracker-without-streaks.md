@@ -37,7 +37,7 @@ Maybe you sleep better on days you walk. Maybe meditation doesn't change much, b
 
 - **Log a habit** as a simple yes/no or a duration.
 - **See it in How often**, by day, week or month.
-- **Find out if it helps.** Insights looks for links between your habits and your feelings, and only shows ones unlikely to be chance.
+- **Find out if it helps.** Insights looks for links between your habits and your feelings, and leaves out most that are likely to be chance.
 - **Before & after** shows how things looked before and after the day you started.
 
 There's a starting setup on our page about [building a new habit, kindly]({{ "/uses/habits/" | relative_url }}). We also wrote about [why a pattern is a question, not an answer]({{ "/blog/2026/10/a-pattern-is-a-question-not-an-answer/" | relative_url }}).

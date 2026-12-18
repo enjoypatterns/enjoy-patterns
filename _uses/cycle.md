@@ -19,7 +19,7 @@ Many people notice that the same weeks of each month feel different: more tired,
 
 ## A setup that stays private
 
-Cycle data is some of the most sensitive information there is. In Patterns, it never leaves your iPhone. If you turn on **Apple Health**, period days are imported read-only into your encrypted journal. You can delete imported data at any time from the connection's page.
+Cycle data is some of the most sensitive information there is. In Patterns, it stays encrypted on your iPhone. If you turn on iCloud sync, it's encrypted before it's uploaded, so Apple can't read it. If you turn on **Apple Health**, period days are imported read-only into your encrypted journal. You can delete imported data at any time from the connection's page.
 
 ## Ideas to try
 

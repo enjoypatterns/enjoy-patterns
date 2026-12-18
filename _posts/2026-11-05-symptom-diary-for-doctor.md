@@ -54,7 +54,7 @@ If you'd rather not hand over your phone, show a screenshot or read out your sum
 - **Log in seconds** with your own trackers: a scale, a choice, a duration, a note.
 - **See the bigger picture** in Timeline, How often and Trend, which make it easier to show what the last few months looked like.
 - **Notice what comes first.** Insights looks for things that tend to happen before your symptoms, up to three days earlier.
-- **It stays on your iPhone.** No account, no server, encrypted. Nothing is shared unless you choose to show it.
+- **It's private.** No account, no server of ours, encrypted on your iPhone (and still encrypted if you turn on iCloud sync). Nothing is shared unless you choose to show it.
 
 Our page on [living with chronic pain or flare-ups]({{ "/uses/chronic-pain/" | relative_url }}) has a starting setup you can borrow.
 

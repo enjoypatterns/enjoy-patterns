@@ -8,8 +8,8 @@ baseurl: ""
 lang: en-GB
 timezone: Europe/London
 
-# Replace with the real App Store link once the app is live.
-app_store_url: "#download"
+# No country in the link: the App Store opens the visitor's own.
+app_store_url: https://apps.apple.com/app/patterns-mood-health-log/id6849206708
 contact_email: hello@enjoypatterns.com
 
 permalink: /blog/:year/:month/:title/

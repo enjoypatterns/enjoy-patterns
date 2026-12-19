@@ -178,26 +178,29 @@ description: A private journal for iPhone. Log how you feel and what you do, and
     <div class="section-head">
       <p class="eyebrow">Pricing</p>
       <h2>Free for everyone</h2>
-      <p>Every feature is free, with no ads, no subscription and nothing sold about you. If Patterns helps you, you can leave an optional tip in Settings. Tips don't unlock anything; they help keep Patterns going.</p>
+      <p>Every feature is free, with no ads, no subscription and nothing sold about you. If Patterns helps you, you can leave an optional tip on Ko-fi or in the app's Settings. Tips don't unlock anything; they help keep Patterns going.</p>
     </div>
     <div class="plans">
-      <div class="plan">
-        <h3>Small tip</h3>
-        <div class="price">£2.99 <small>once</small></div>
+      <a class="plan" href="{{ site.ko_fi_url }}/5">
+        <h3>Coffee</h3>
+        <div class="price">$5</div>
         <p>A coffee's worth of thanks.</p>
-      </div>
-      <div class="plan featured">
-        <h3>Kind tip</h3>
-        <div class="price">£4.99 <small>once</small></div>
+        <span class="plan-link">{% include ko-fi-icon.html %} <span>Tip on Ko-fi</span></span>
+      </a>
+      <a class="plan featured" href="{{ site.ko_fi_url }}/10">
+        <h3>Coffee and cake</h3>
+        <div class="price">$10</div>
         <p>Helps keep Patterns going.</p>
-      </div>
-      <div class="plan">
-        <h3>Generous tip</h3>
-        <div class="price">£9.99 <small>once</small></div>
+        <span class="plan-link">{% include ko-fi-icon.html %} <span>Tip on Ko-fi</span></span>
+      </a>
+      <a class="plan" href="{{ site.ko_fi_url }}/20">
+        <h3>Coffee and pizza (why not?)</h3>
+        <div class="price">$20</div>
         <p>Makes a real difference.</p>
-      </div>
+        <span class="plan-link">{% include ko-fi-icon.html %} <span>Tip on Ko-fi</span></span>
+      </a>
     </div>
-    <p class="fine">Tips are entirely optional. Prices are shown in pounds; the App Store shows the price for your country.</p>
+    <p class="fine">Tips are entirely optional. These open our Ko-fi page, where you can change the amount. Tips in the app go through the App Store, which shows the price for your country.</p>
   </div>
 </section>
 

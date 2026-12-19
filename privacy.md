@@ -35,7 +35,10 @@ An activity log, stored inside your encrypted journal, records every time a conn
 
 ## Purchases
 
-Patterns is free. Tips are optional in-app purchases handled by Apple through the App Store. They don't unlock anything, and we don't receive your payment details.
+Patterns is free. Tips are optional and don't unlock anything, and we never receive your card details.
+
+- **In the app,** tips are in-app purchases handled by Apple through the App Store.
+- **From this website,** tips are made on [Ko-fi]({{ site.ko_fi_url }}) and paid through PayPal or Stripe, under their own privacy policies. We see the amount and any name or message you leave, and may also receive your email address. None of this is linked to your journal.
 
 ## Not medical advice
 

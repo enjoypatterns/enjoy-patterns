@@ -135,7 +135,8 @@ p { margin: 0 0 1em; }
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+/* The menu wraps under the logo on narrow windows: the padding keeps both off the edges. */
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; min-height: 64px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--serif); font-size: 1.3rem; }
 .brand img { border-radius: 9px; }
 .nav { display: flex; align-items: center; gap: 4px 18px; flex-wrap: wrap; font-size: .95rem; }
@@ -143,7 +144,6 @@ p { margin: 0 0 1em; }
 .nav a:hover, .nav a[aria-current] { color: var(--ink); }
 .nav .nav-cta { color: var(--accent-ink); background: var(--accent); padding: .45em 1em; border-radius: 999px; font-weight: 600; }
 @media (max-width: 719px) {
-  .header-inner { padding-top: 10px; padding-bottom: 10px; }
   .nav { width: 100%; justify-content: space-between; gap: 6px 12px; font-size: .9rem; }
   .nav a[href$="#features"], .nav .nav-privacy { display: none; }
 }
@@ -287,6 +287,11 @@ h1 .use-dot { margin-right: 16px; position: relative; top: -4px; }
 .plans { display: grid; gap: 18px; }
 @media (min-width: 760px) { .plans { grid-template-columns: repeat(3, 1fr); } }
 .plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+a.plan { display: block; color: var(--ink); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+a.plan:hover { color: var(--ink); transform: translateY(-2px); box-shadow: var(--shadow); }
+.plan .plan-link { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 600; font-size: .95rem; }
+.plan .plan-link span { text-decoration: underline; text-underline-offset: 3px; }
+.kofi-icon { flex: none; }
 .plan.featured { border-color: var(--sage); box-shadow: 0 0 0 1px var(--sage); }
 .plan .price { font-family: var(--serif); font-size: 2rem; margin: .2em 0; }
 .plan .price small { font-family: var(--sans); font-size: .9rem; color: var(--ink-soft); }

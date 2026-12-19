@@ -14,4 +14,4 @@ bundle exec jekyll serve                       # http://localhost:4000
 - Privacy: `privacy.md`
 - Styles: `assets/css/main.css` (light/dark, colours taken from the ensō logo)
 
-The site address, App Store link and contact email are set in `_config.yml` (`url`, `app_store_url`, `contact_email`).
+The site address, App Store link, Ko-fi page and contact email are set in `_config.yml` (`url`, `app_store_url`, `ko_fi_url`, `contact_email`).

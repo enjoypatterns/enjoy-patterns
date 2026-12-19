@@ -8,7 +8,7 @@ Many people know the feeling. You wait weeks for an appointment, sit down, and s
 
 A **symptom diary** won't fix a rushed appointment. But it can make those ten minutes count, and it can help you feel less alone with the details.
 
-<p class="note">This is a guide to keeping notes, not medical advice. If something feels urgent or is getting worse quickly, please don't wait for an appointment.</p>
+<p class="note">This is a guide to keeping notes, not medical advice. If something feels urgent or is getting worse quickly, please don’t wait for an appointment.</p>
 
 ## What doctors usually find useful
 
@@ -29,7 +29,7 @@ The best symptom diary is the one you'll still be keeping in six weeks. On hard 
 
 If you're tracking a few things, keep them separate. A list of clear choices, like "nausea", "dizziness" or "fatigue", is easier to look back on than paragraphs of free text.
 
-Some conditions need a more regular record. If you think you might have premenstrual dysphoric disorder (PMDD), for example, here's [how to track PMDD symptoms]({{ "/blog/2026/12/how-to-track-pmdd-symptoms/" | relative_url }}) day by day.
+Some conditions need a more regular record. If you think you might have premenstrual dysphoric disorder (PMDD), for example, here's [how to track PMDD symptoms]({{ "/blog/2026/12/how-to-track-pmdd-symptoms/" | relative_url }}) day by day. If your periods have become irregular, a [perimenopause symptom diary]({{ "/blog/2026/12/perimenopause-symptom-diary/" | relative_url }}) goes by dates instead.
 
 ## Turn months of notes into one page
 

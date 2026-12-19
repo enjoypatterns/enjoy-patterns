@@ -27,4 +27,4 @@ Cycle data is some of the most sensitive information there is. In Patterns, it s
 - Use **Timeline** to see everything side by side across several months.
 - Use **Trend** on a scale, like Energy, to see whether there's a rhythm to it.
 
-If the weeks before your period are very hard, our guide on [how to track PMDD symptoms for your doctor]({{ "/blog/2026/12/how-to-track-pmdd-symptoms/" | relative_url }}) covers what to write down.
+If the weeks before your period are very hard, our guide on [how to track PMDD symptoms for your doctor]({{ "/blog/2026/12/how-to-track-pmdd-symptoms/" | relative_url }}) covers what to write down. If your periods no longer come when you expect them, there's one on [keeping a perimenopause symptom diary]({{ "/blog/2026/12/perimenopause-symptom-diary/" | relative_url }}) too.

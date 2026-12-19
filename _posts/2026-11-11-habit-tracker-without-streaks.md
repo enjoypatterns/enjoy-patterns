@@ -41,3 +41,7 @@ Maybe you sleep better on days you walk. Maybe meditation doesn't change much, b
 - **Before & after** shows how things looked before and after the day you started.
 
 There's a starting setup on our page about [building a new habit, kindly]({{ "/uses/habits/" | relative_url }}). We also wrote about [why a pattern is a question, not an answer]({{ "/blog/2026/10/a-pattern-is-a-question-not-an-answer/" | relative_url }}).
+
+## If you'd still like a streak
+
+Some people do better with one, and that's fine too. Our other app, [Nousoma](https://nousoma.app/), keeps a streak for short exercises, brain games and breathing, with freezes for the days you miss. It also has routines, levels and app locks to help you keep going.

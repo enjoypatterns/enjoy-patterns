@@ -27,4 +27,4 @@ Free text is kept for you, but it isn't analysed. If you log meals as **choices*
 - Include **Stress**, because many people find it matters as much as what they ate.
 - Patterns checks for links up to three days apart and keeps the strongest one, which helps with slower reactions.
 
-<p class="note">If you're thinking about cutting out foods, it's worth talking to a doctor or dietitian first. Your notes from Patterns can help that conversation.</p>
+<p class="note">If you’re thinking about cutting out foods, it’s worth talking to a doctor or dietitian first. Your notes from Patterns can help that conversation.</p>

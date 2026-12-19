@@ -3,9 +3,9 @@ layout: default
 ---
 <article class="wrap prose-page">
   <header class="page-head">
-    <p class="eyebrow"><a href="{{ '/uses/' | relative_url }}">How people use Patterns</a></p>
-    <h1><span class="use-dot" style="--dot: {{ page.color }}"></span>{{ page.title }}</h1>
-    <p class="lead">{{ page.summary }}</p>
+    <p class="eyebrow"><span class="use-dot" style="--dot: {{ page.color }}"></span><a href="{{ '/uses/' | relative_url }}">How people use Patterns</a></p>
+    <h1>{{ page.title | smartify }}</h1>
+    <p class="lead">{{ page.summary | smartify }}</p>
   </header>
 
   {% if page.trackers %}
@@ -15,7 +15,7 @@ layout: default
       {% for t in page.trackers %}
       <li>
         <span class="tracker-name"><span class="use-dot" style="--dot: {{ t.color | default: page.color }}"></span>{{ t.name }}</span>
-        <span class="tracker-details">{{ t.details }}</span>
+        <span class="tracker-details">{{ t.details | smartify }}</span>
       </li>
       {% endfor %}
     </ul>
@@ -33,8 +33,8 @@ layout: default
       {% for u in others %}
       <a class="use-card" href="{{ u.url | relative_url }}" style="--dot: {{ u.color }}">
         <span class="use-dot"></span>
-        <h3>{{ u.title }}</h3>
-        <p>{{ u.summary }}</p>
+        <h3>{{ u.title | smartify }}</h3>
+        <p>{{ u.summary | smartify }}</p>
       </a>
       {% endfor %}
     </div>

@@ -8,7 +8,7 @@ Starting a new medication, or changing a dose, can feel uncertain. Is it working
 
 It's hard to remember how you felt three weeks ago. A short daily diary makes it much easier to see.
 
-<p class="note">Please don't stop or change a medication based on your diary alone. Bring your notes to your doctor or pharmacist and decide together. If you have a severe reaction, seek help straight away.</p>
+<p class="note">Please don’t stop or change a medication based on your diary alone. Bring your notes to your doctor or pharmacist and decide together. If you have a severe reaction, seek help straight away.</p>
 
 ## Start before you start, if you can
 

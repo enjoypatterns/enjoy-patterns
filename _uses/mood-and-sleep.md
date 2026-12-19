@@ -29,4 +29,4 @@ Patterns comes with a **Feeling** tracker already set up, with a list of common 
 
 Seeing that low days follow short nights isn't a verdict on you. It's information you can use, or simply hold, at whatever pace suits you.
 
-<p class="note">If you're going through a hard time, Patterns isn't a replacement for support. Talking to someone you trust, or a professional, can help.</p>
+<p class="note">If you’re going through a hard time, Patterns isn’t a replacement for support. Talking to someone you trust, or a professional, can help.</p>

@@ -48,4 +48,4 @@ Privacy matters, but so does usefulness. A good mood journal also lets you:
 
 See our [mood and sleep]({{ "/uses/mood-and-sleep/" | relative_url }}) setup, or read [why Patterns has no account and no server]({{ "/blog/2026/10/why-patterns-has-no-account/" | relative_url }}).
 
-<p class="note">If you're going through a hard time, a journal can help, but it isn't a replacement for support. Talking to someone you trust, or a professional, can make a real difference.</p>
+<p class="note">If you’re going through a hard time, a journal can help, but it isn’t a replacement for support. Talking to someone you trust, or a professional, can make a real difference.</p>

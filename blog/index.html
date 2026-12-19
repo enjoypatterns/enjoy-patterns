@@ -13,8 +13,8 @@ description: Notes on noticing and gentle self-tracking from the people who make
     {% for post in site.posts %}
     <li>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time>
-      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p>{{ post.lead }}</p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | smartify }}</a></h2>
+      <p>{{ post.lead | smartify }}</p>
     </li>
     {% endfor %}
   </ul>

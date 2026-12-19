@@ -17,13 +17,13 @@ description: A private journal for iPhone. Log how you feel and what you do, and
       <p class="hero-note">Free, with no account and no ads. Your journal is encrypted on your iPhone, and optional iCloud sync keeps it encrypted too.</p>
     </div>
     <div class="hero-art">
-      <img class="enso" src="{{ '/assets/img/enso-wide.jpg' | relative_url }}" alt="A soft watercolour circle in sage, rose and peach, the Patterns logo" width="1200" height="655">
+      <img class="enso" src="{{ '/assets/img/enso-paper.jpg' | relative_url }}" alt="A soft watercolour circle in sage, rose and peach, the Patterns logo" width="1140" height="604">
       <div class="insight-card" role="note" aria-label="Example insight">
         <span class="label">A pattern Patterns noticed</span>
         <p>Headaches were logged more often <strong>the day after</strong> nights with under 6 hours of sleep.</p>
         <div class="chips">
           <span class="chip" style="--dot:#e0919f">Headache</span>
-          <span class="chip" style="--dot:#4f6470">Sleep</span>
+          <span class="chip" style="--dot:var(--dot-slate)">Sleep</span>
           <span class="chip" style="--dot:#7f9c86">next day</span>
         </div>
       </div>
@@ -36,20 +36,23 @@ description: A private journal for iPhone. Log how you feel and what you do, and
     <div class="section-head">
       <p class="eyebrow">How it works</p>
       <h2>Small notes, in your own words. Over time, a clearer picture.</h2>
-      <p>There's no right way to use Patterns. Log when you remember, skip the days you don't. It's here to help, not to keep score.</p>
+      <p>There’s no right way to use Patterns. Log when you remember, skip the days you don’t. It’s here to help, not to keep score.</p>
     </div>
     <div class="steps">
       <div class="step" style="--dot:#c9d8cc">
         <h3>Choose what matters to you</h3>
-        <p>Make a tracker for anything: a feeling, a symptom, a habit, a medication, a walk. Give it the details that are useful, like a 1–10 scale, a choice, a duration or a place.</p>
+        <p>Make a tracker for anything: a feeling, a symptom, a habit, a medication, a walk. Give it the details that are useful, like a <span class="nowrap">1–10</span> scale, a choice, a duration or a place.</p>
+        <img class="step-shot" src="{{ '/assets/img/app-ideas.webp' | relative_url }}" alt="The Start from an idea screen, with ideas like migraines and headaches, mood and sleep, and cycle-aware tracking" width="640" height="890" loading="lazy">
       </div>
       <div class="step" style="--dot:#f6dde0">
         <h3>Log it on the calendar</h3>
         <p>Tap + and add a note in a few seconds. Each thing you log becomes a small coloured dot on that day, so a month tells its own story at a glance.</p>
+        <img class="step-shot" src="{{ '/assets/img/app-calendar.webp' | relative_url }}" alt="The calendar in the app, with coloured dots on each day and the day’s sleep, energy and feeling entries below" width="640" height="890" loading="lazy">
       </div>
       <div class="step" style="--dot:#f2cdb0">
         <h3>Let the patterns surface</h3>
         <p>Insights checks what tends to happen together, the next day, or on certain weekdays and times, and leaves out most links that are likely to be chance.</p>
+        <img class="step-shot" src="{{ '/assets/img/app-insights.webp' | relative_url }}" alt="The Insights screen, listing patterns such as energy tending to be higher when sleep duration is higher" width="640" height="890" loading="lazy">
       </div>
     </div>
   </div>
@@ -61,12 +64,12 @@ description: A private journal for iPhone. Log how you feel and what you do, and
       <div>
         <p class="eyebrow">The calendar</p>
         <h2>A month you can read at a glance</h2>
-        <p class="lead">Every tracker has its own colour and icon. Busy days, quiet weeks, the stretch where things felt heavy: you'll see them without having to remember them.</p>
+        <p class="lead">Every tracker has its own colour and icon. Busy days, quiet weeks, the stretch where things felt heavy: you’ll see them without having to remember them.</p>
         <ul class="check-list">
           <li>Log something now, or pick a day first to add it there</li>
           <li>Add photos, videos or files to any entry, each one encrypted</li>
           <li>Filter chips let you focus on just the trackers you want to see</li>
-          <li>With Health or Weather on, each day gets an <em>Auto-tracked</em> card</li>
+          <li>With Health or Weather on, each day gets an <em class="nowrap">Auto-tracked</em> card</li>
         </ul>
       </div>
       <div class="calendar-mock" aria-hidden="true">
@@ -74,7 +77,7 @@ description: A private journal for iPhone. Log how you feel and what you do, and
         <div class="grid">
           {% assign dows = "M,T,W,T,F,S,S" | split: "," %}
           {% for d in dows %}<div class="dow">{{ d }}</div>{% endfor %}
-          {% for i in (1..28) %}
+          {% for i in (1..31) %}
             {% assign m3 = i | modulo: 3 %}{% assign m4 = i | modulo: 4 %}{% assign m5 = i | modulo: 5 %}{% assign m7 = i | modulo: 7 %}
             <div class="day{% if i == 24 %} today{% endif %}">{{ i }}
               <span class="dots">
@@ -96,22 +99,22 @@ description: A private journal for iPhone. Log how you feel and what you do, and
     <div class="section-head">
       <p class="eyebrow">Insights</p>
       <h2>Gentle explanations, not judgements</h2>
-      <p>Patterns explains what it finds in plain language, and you can tap any pattern to see it charted. It's careful, too: it accounts for how many things it checks, so a bigger journal doesn't fill up with coincidences.</p>
+      <p>Patterns explains what it finds in plain language, and you can tap any pattern to see it charted. It’s careful, too: it accounts for how many things it checks, so a bigger journal doesn’t fill up with coincidences.</p>
     </div>
     <div class="features">
       <div class="feature" style="--dot:#e0919f">
         <h3>Patterns</h3>
-        <p>Same-day and next-day links, numbers that move together, trends, and weekday or time-of-day peaks, each described in a sentence.</p>
+        <p>Same-day and next-day links, numbers that move together, trends, and weekday or <span class="nowrap">time-of-day</span> peaks, each described in a sentence.</p>
       </div>
       <div class="feature" style="--dot:#7f9c86">
         <h3>Timeline</h3>
-        <p>Every entry as a dot on its tracker's row. Bigger dots mean higher intensity, so heavier days stand out softly.</p>
+        <p>Every entry as a dot on its tracker’s row. Bigger dots mean higher intensity, so heavier days stand out softly.</p>
       </div>
       <div class="feature" style="--dot:#e7b48c">
         <h3>How often</h3>
         <p>Counts per day, week or month, stacked by tracker. Useful for seeing whether something is becoming more or less frequent.</p>
       </div>
-      <div class="feature" style="--dot:#4f6470">
+      <div class="feature" style="--dot:var(--dot-slate)">
         <h3>Trend</h3>
         <p>Any number or count over time, with a moving average and simple summary statistics.</p>
       </div>
@@ -130,25 +133,25 @@ description: A private journal for iPhone. Log how you feel and what you do, and
 <section class="section privacy-band" id="privacy">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow" style="color:inherit;opacity:.75">Privacy</p>
+      <p class="eyebrow">Privacy</p>
       <h2>What you write here is yours</h2>
       <p>The things people track are often the most personal things in their lives. Patterns was built around that from the very first line of code.</p>
     </div>
     <div class="features">
       <div class="feature" style="--dot:#f2cdb0">
         <h3>Encrypted on your iPhone</h3>
-        <p>Every tracker, entry and attachment is encrypted with AES-256. There's no account and no Patterns server, so there's nothing for us to see. If you turn on iCloud sync, your journal is encrypted before it leaves your iPhone, so Apple stores only data it can't read.</p>
+        <p>Every tracker, entry and attachment is encrypted with AES-256. There’s no account and no Patterns server, so there’s nothing for us to see. If you turn on iCloud sync, your journal is encrypted before it leaves your iPhone, so Apple stores only data it can’t read.</p>
       </div>
       <div class="feature" style="--dot:#e0919f">
         <h3>Every connection starts off</h3>
-        <p>Health, Weather, Siri, Maps, widgets and iCloud sync are optional and off until you turn them on, each with a clear page explaining what's shared.</p>
+        <p>Health, Weather, Siri, Maps, widgets and iCloud sync are optional and off until you turn them on, each with a clear page explaining what’s shared.</p>
       </div>
       <div class="feature" style="--dot:#9db5a2">
         <h3>A record of every use</h3>
         <p>An activity log, kept inside your encrypted journal, shows every time a connection was used. Add a password or Face ID lock whenever you like.</p>
       </div>
     </div>
-    <p style="margin-top:28px"><a href="{{ '/privacy/' | relative_url }}">Read how privacy works in Patterns &rarr;</a></p>
+    <p class="section-link"><a href="{{ '/privacy/' | relative_url }}">Read how privacy works in Patterns &rarr;</a></p>
   </div>
 </section>
 
@@ -164,8 +167,8 @@ description: A private journal for iPhone. Log how you feel and what you do, and
       {% for u in featured limit: 6 %}
       <a class="use-card" href="{{ u.url | relative_url }}" style="--dot: {{ u.color }}">
         <span class="use-dot"></span>
-        <h3>{{ u.title }}</h3>
-        <p>{{ u.summary }}</p>
+        <h3>{{ u.title | smartify }}</h3>
+        <p>{{ u.summary | smartify }}</p>
       </a>
       {% endfor %}
     </div>
@@ -178,13 +181,13 @@ description: A private journal for iPhone. Log how you feel and what you do, and
     <div class="section-head">
       <p class="eyebrow">Pricing</p>
       <h2>Free for everyone</h2>
-      <p>Every feature is free, with no ads, no subscription and nothing sold about you. If Patterns helps you, you can leave an optional tip on Ko-fi or in the app's Settings. Tips don't unlock anything; they help keep Patterns going.</p>
+      <p>Every feature is free, with no ads, no subscription and nothing sold about you. If Patterns helps you, you can leave an optional tip on Ko-fi or in the app’s Settings. Tips don’t unlock anything; they help keep Patterns going.</p>
     </div>
     <div class="plans">
       <a class="plan" href="{{ site.ko_fi_url }}/5">
         <h3>Coffee</h3>
         <div class="price">$5</div>
-        <p>A coffee's worth of thanks.</p>
+        <p>A coffee’s worth of thanks.</p>
         <span class="plan-link">{% include ko-fi-icon.html %} <span>Tip on Ko-fi</span></span>
       </a>
       <a class="plan featured" href="{{ site.ko_fi_url }}/10">
@@ -214,8 +217,8 @@ description: A private journal for iPhone. Log how you feel and what you do, and
       {% for post in site.posts limit: 3 %}
       <a class="use-card" href="{{ post.url | relative_url }}" style="--dot:#e7b48c">
         <time class="eyebrow" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time>
-        <h3>{{ post.title }}</h3>
-        <p>{{ post.lead }}</p>
+        <h3>{{ post.title | smartify }}</h3>
+        <p>{{ post.lead | smartify }}</p>
       </a>
       {% endfor %}
     </div>
@@ -235,19 +238,19 @@ description: A private journal for iPhone. Log how you feel and what you do, and
       </details>
       <details>
         <summary>Can anyone else read my journal?</summary>
-        <p>No. Your journal is encrypted on your iPhone and there is no account or Patterns server. If you turn on iCloud sync, it's encrypted before it's uploaded to your own private iCloud, so Apple can't read it either. You can add a password or a Face ID / Touch ID lock, and the app hides its contents in the app switcher.</p>
+        <p>No. Your journal is encrypted on your iPhone and there is no account or Patterns server. If you turn on iCloud sync, it’s encrypted before it’s uploaded to your own private iCloud, so Apple can’t read it either. You can add a password or a Face ID / Touch ID lock, and the app hides its contents in the app switcher.</p>
       </details>
       <details>
         <summary>What happens if I forget my password?</summary>
-        <p>If you set a password, it's the only key to your journal. There's no recovery, because we never have a copy. Choose one you'll remember, or keep it somewhere safe. Using Face ID alongside it helps too.</p>
+        <p>If you set a password, it’s the only key to your journal. There’s no recovery, because we never have a copy. Choose one you’ll remember, or keep it somewhere safe. Using Face ID alongside it helps too.</p>
       </details>
       <details>
         <summary>Is Patterns a medical app?</summary>
-        <p>No. Patterns is a personal journal, not a medical device. It doesn't diagnose, treat or give medical advice, and its patterns are correlations in what you log, not conclusions about your health, so please don't make health decisions based on them. It can help you bring clearer notes to a conversation with your doctor or therapist. If you have any concerns about your health, talk to a doctor or another qualified health professional.</p>
+        <p>No. Patterns is a personal journal, not a medical device. It doesn’t diagnose, treat or give medical advice, and its patterns are correlations in what you log, not conclusions about your health, so please don’t make health decisions based on them. It can help you bring clearer notes to a conversation with your doctor or therapist. If you have any concerns about your health, talk to a doctor or another qualified health professional.</p>
       </details>
       <details>
         <summary>Does a pattern mean one thing causes another?</summary>
-        <p>Not necessarily. A pattern means two things tended to happen together more often than chance would suggest. It's a starting point for curiosity, not a conclusion. We wrote more about this <a href="{{ '/blog/' | relative_url }}">on the blog</a>.</p>
+        <p>Not necessarily. A pattern means two things tended to happen together more often than chance would suggest. It’s a starting point for curiosity, not a conclusion. We wrote more about this <a href="{{ '/blog/' | relative_url }}">on the blog</a>.</p>
       </details>
       <details>
         <summary>Can I move my journal to a new iPhone?</summary>
@@ -258,8 +261,8 @@ description: A private journal for iPhone. Log how you feel and what you do, and
         <p>Yes. In Settings you can load demo data: four months of example entries with patterns already in them, so you can explore the charts first.</p>
       </details>
       <details>
-        <summary>I have an idea, or something isn't working. Where do I tell you?</summary>
-        <p>We'd love to hear it. You can <a href="{{ '/feedback/' | relative_url }}">request a feature</a> or <a href="{{ '/feedback/#bug' | relative_url }}">report a bug</a>, and every message is read.</p>
+        <summary>I have an idea, or something isn’t working. Where do I tell you?</summary>
+        <p>We’d love to hear it. You can <a href="{{ '/feedback/' | relative_url }}">request a feature</a> or <a href="{{ '/feedback/#bug' | relative_url }}">report a bug</a>, and every message is read.</p>
       </details>
     </div>
   </div>

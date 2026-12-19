@@ -8,7 +8,7 @@ If you live with IBS or a sensitive gut, you've probably wondered about almost e
 
 Sometimes the answer is clear. Often it isn't, because the gut doesn't work on a simple timetable. A food and symptom diary can help untangle it.
 
-<p class="note">This is a guide to keeping notes, not medical advice. If you're thinking about cutting out foods, or have symptoms like weight loss or blood, please talk to a doctor or registered dietitian first.</p>
+<p class="note">This is a guide to keeping notes, not medical advice. If you’re thinking about cutting out foods, or have symptoms like weight loss or blood, please talk to a doctor or registered dietitian first.</p>
 
 ## Why it's hard to spot food triggers
 

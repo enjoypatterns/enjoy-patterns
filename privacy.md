@@ -26,7 +26,7 @@ Settings › Privacy & connections is the only place where anything that reaches
 | Place names | Apple | Sends the coordinates of that one location to Apple to get a place name. |
 | Maps | Apple | Shows an Apple Maps preview, which loads map tiles for that area. |
 | Apple Health | Stays on device | Read-only import of the Health data you approve, such as sleep, steps, heart rate, HRV, workouts, time in daylight and period days. Patterns never writes to Health. |
-| Weather | Apple (WeatherKit) | Daily weather for one location, rounded to about 1 km. |
+| Weather | Apple (WeatherKit) | Daily weather for one location, rounded to about 1 km. |
 | Siri & Shortcuts | Apple (Siri speech) | Lets you say "Log Headache in Patterns". Entries are sealed and only readable once you unlock. So Siri can offer them, the names, colours and icons of trackers you created are kept unencrypted on your iPhone. |
 | Widgets | Stays on device | Log with one tap from the Home Screen, Lock Screen and Control Center. Entries are sealed until you unlock. So widgets can show them, the names, colours and icons of trackers you created are kept unencrypted on your iPhone. |
 | iCloud sync | Your private iCloud (Apple) | Keeps your journal on all your devices. It's encrypted on your iPhone first, so Apple stores only data it can't read. Your other devices get the key wrapped by your password, or through iCloud Keychain (end-to-end encrypted) if you don't use one. Apple can see how many records there are, their sizes and when they change. |

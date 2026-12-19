@@ -13,7 +13,7 @@ For a week or two each month, everything feels heavier. Then your period arrives
 
 If you think it might be premenstrual dysphoric disorder (PMDD), it helps to track PMDD symptoms day by day, so the diary can do some of that explaining. [No blood, hormone or saliva test can confirm PMDD](https://www.iapmd.org/pmds-toolkit/tracking-your-symptoms), so doctors look at when your symptoms come and go.
 
-<p class="note">This is a guide to keeping notes, not medical advice, and a diary can't tell you on its own whether you have PMDD. You can see a GP before you've finished one. Suicidal thoughts can be part of PMDD. If you're having them, please don't wait for the diary. In the UK you can call NHS 111 and choose the mental health option, or call Samaritans free on 116 123. If your life is at risk, call 999 or go to A&amp;E.</p>
+<p class="note">This is a guide to keeping notes, not medical advice, and a diary can’t tell you on its own whether you have PMDD. You can see a GP before you’ve finished one. Suicidal thoughts can be part of PMDD. If you’re having them, please don’t wait for the diary. In the UK you can call NHS 111 and choose the mental health option, or call Samaritans free on 116 123. If your life is at risk, call 999 or go to A&amp;E.</p>
 
 <img src="{{ '/assets/blog/symptom-diary-notebook-watercolour-dots.webp' | relative_url }}" alt="An open notebook on a wooden desk, with a row of watercolour dots that grow larger and deeper, then small and pale again, beside a pencil, a lamp and a cup of tea." width="1344" height="756">
 

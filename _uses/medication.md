@@ -27,4 +27,4 @@ In Insights, **Before & after** lets you pick a metric and a day, or "the first 
 - Log side effects as choices rather than free text, so each one can be checked on its own.
 - Keep it simple. A few honest entries a week are more useful than a perfect record.
 
-<p class="note">Please don't change or stop a medication based on what you see in Patterns. Bring your notes to your doctor or pharmacist and decide together.</p>
+<p class="note">Please don’t change or stop a medication based on what you see in Patterns. Bring your notes to your doctor or pharmacist and decide together.</p>

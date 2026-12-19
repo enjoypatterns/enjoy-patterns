@@ -14,6 +14,8 @@ Looking at that list, one thing became clear. A journal like this only works if 
 - **Everything optional starts off.** Health, Weather, Siri, Maps, widgets and iCloud sync can be useful, so they're there. But each is off until you turn it on, and each has its own page explaining exactly what it shares and with whom.
 - **A record of every use.** An activity log, kept inside your encrypted journal, shows every time a connection was used.
 
+If you're wondering about iCloud in general, the blog for Hedgehog Bits, our encrypted vault app, explains [what Apple can and can't see in iCloud](https://hedgehogbits.com/blog/2026/12/is-icloud-encrypted/).
+
 ## What that costs
 
 Choosing privacy this way has trade-offs, and we'd rather be upfront about them.

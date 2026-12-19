@@ -46,6 +46,8 @@ Small experiments work better than big rules:
 
 Then keep logging, and compare.
 
+If you'd like your iPhone to help, our other app, Nousoma, has a guide to [stopping doomscrolling on iPhone](https://nousoma.app/blog/2026/12/how-to-stop-doomscrolling-on-iphone/) with Screen Time limits.
+
 ## How Patterns can help
 
 [Patterns]({{ "/" | relative_url }}) includes a **Doom scrolling** tracker out of the box, with a duration and an app choice, next to a **Feeling** tracker.

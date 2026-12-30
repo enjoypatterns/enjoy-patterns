@@ -19,10 +19,12 @@ Skin can be hard to describe in words, and changes are slow enough that it's eas
 
 ## Photos, privately
 
-You can attach photos to any entry. Each one is encrypted individually and stays inside Patterns, not in your camera roll, unless you choose to share it.
+You can add photos to any entry from your photo library. Patterns keeps its own copy, encrypted individually, so you can delete the original from Photos if you'd rather it wasn't there.
 
 ## Ideas to try
 
 - Take a photo in similar light every few days, attached to a **Skin** entry.
 - Log new products or changes in routine as choices.
 - Turn on **Weather** if you're curious about humidity or seasons.
+
+If you have eczema, our guide to keeping an [eczema trigger diary]({{ "/blog/2026/12/eczema-trigger-diary/" | relative_url }}) covers what to note and why flare-ups can show up days later.

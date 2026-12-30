@@ -24,3 +24,5 @@ Patterns works just as well for these notes. Add a person in Patterns, like your
 - Add each person you look after, so their notes and patterns stay separate from yours. For a pet, a clearly named tracker like "Pet appetite" works well.
 - Attach photos of rashes or medication labels so you have them at hand.
 - Before an appointment, open **Timeline** to see the last few weeks at a glance.
+
+{% include post-link.html slug="meltdown-diary" prefix="If your child has meltdowns, our guide to keeping a " text="meltdown diary" suffix=" covers what to note before, during and after each one." %}

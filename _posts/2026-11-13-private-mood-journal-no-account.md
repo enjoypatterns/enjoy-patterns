@@ -31,7 +31,7 @@ You shouldn't have to read every policy to feel safe writing "anxious" on a Tues
 Privacy matters, but so does usefulness. A good mood journal also lets you:
 
 - **Log quickly**, with a few words or a tap, so you'll keep it up.
-- **Choose from feelings**, not just a single score. "Anxious" and "tired" can tell very different stories.
+- **Choose from feelings**, not just a single score. "Anxious" and "tired" can tell very different stories, and if anxiety is the one you want to understand, an [anxiety trigger journal]({{ "/blog/2026/12/anxiety-trigger-journal/" | relative_url }}) adds a few notes about what came before.
 - **Add context**, like sleep, exercise, caffeine or time outside.
 - **See patterns** over weeks and months, without judgement.
 - **Skip days** without losing anything. No streaks, no guilt.

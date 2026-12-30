@@ -53,7 +53,7 @@ Give it **at least four to six weeks**, and longer if you can. You need enough o
 
 Look at the days before your worse days, not just the same day. Do certain categories show up more often in the day or two before? Does stress show up as often as food?
 
-Treat what you find as a question to explore with a professional, not a list of foods to ban. Cutting out lots of foods without support can make eating stressful, and a dietitian can help you test things safely. The same goes for skin: an [eczema trigger diary]({{ "/blog/2026/12/eczema-trigger-diary/" | relative_url }}) looks at food alongside soaps, heat and stress.
+Treat what you find as a question to explore with a professional, not a list of foods to ban. Cutting out lots of foods without support can make eating stressful, and a dietitian can help you test things safely. {% include post-link.html slug="eczema-trigger-diary" prefix="The same goes for skin: an " text="eczema trigger diary" suffix=" looks at food alongside soaps, heat and stress." %}
 
 ## How Patterns can help
 

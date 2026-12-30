@@ -27,4 +27,4 @@ You can add photos to any entry from your photo library. Patterns keeps its own 
 - Log new products or changes in routine as choices.
 - Turn on **Weather** if you're curious about humidity or seasons.
 
-If you have eczema, our guide to keeping an [eczema trigger diary]({{ "/blog/2026/12/eczema-trigger-diary/" | relative_url }}) covers what to note and why flare-ups can show up days later.
+{% include post-link.html slug="eczema-trigger-diary" prefix="If you have eczema, our guide to keeping an " text="eczema trigger diary" suffix=" covers what to note and why flare-ups can show up days later." %}

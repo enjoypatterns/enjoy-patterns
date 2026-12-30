@@ -1,0 +1,38 @@
+---
+layout: default
+title: Page not found
+description: This page doesn't exist, or has moved. Here are some places to start instead.
+permalink: /404.html
+sitemap: false
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">Page not found</p>
+      <h1>We couldn’t find that page</h1>
+      <p class="lead">The link may be old, or the page may have moved. One of these might help you find what you were looking for.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="{{ '/' | relative_url }}">Go to the home page</a>
+        <a class="button button-ghost" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="enso" src="{{ '/assets/img/enso-paper.jpg' | relative_url }}" alt="A soft watercolour circle in sage, rose and peach, the Patterns logo" width="1140" height="604">
+    </div>
+  </div>
+</section>
+
+<section class="wrap prose-page">
+  <h2>Recent posts</h2>
+  <ul class="post-list">
+    {% for post in site.posts limit: 4 %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | smartify }}</a></h2>
+      <p>{{ post.lead | smartify }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <p style="margin-top:28px">You can also browse <a href="{{ '/uses/' | relative_url }}">ideas to start from</a>. If a link on our site brought you here, please <a href="mailto:{{ site.contact_email }}">let us know</a> so we can fix it.</p>
+</section>

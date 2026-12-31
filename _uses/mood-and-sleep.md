@@ -22,7 +22,7 @@ Patterns comes with a **Feeling** tracker already set up, with a list of common 
 ## Ideas to try
 
 - Log a feeling once or twice a day, whenever you notice it. A word and a number is enough.
-- Add **Sleep**, either by hand or from Apple Health. If your GP has asked for a sleep diary, here's [what to write each morning]({{ "/blog/2026/12/how-to-keep-a-sleep-diary/" | relative_url }}).
+- Add **Sleep**, either by hand or from Apple Health. If your GP has asked for a sleep diary, here's [what to write each morning]({{ "/blog/2026/12/how-to-keep-a-sleep-diary/" | relative_url }}). {% include post-link.html slug="winter-mood-diary" prefix="If your mood dips every winter, our guide to a " text="winter mood diary" suffix=" covers daylight as well." %}
 - Use **When it happens** to see if certain feelings cluster on particular weekdays or times of day. For anxiety, our guide to an [anxiety trigger journal]({{ "/blog/2026/12/anxiety-trigger-journal/" | relative_url }}) covers what else to note.
 
 ## Be kind with what you find

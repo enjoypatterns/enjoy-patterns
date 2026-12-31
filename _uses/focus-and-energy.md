@@ -21,6 +21,6 @@ Some afternoons feel like wading through fog. Others fly by. If you'd like to un
 
 - Log your energy two or three times a day for a couple of weeks.
 - Use **When it happens** to see your weekday and time-of-day peaks.
-- Use **Compare** to put Coffee and Energy side by side. It checks the same day as well as one day before and after.
+- Use **Compare** to put Coffee and Energy side by side. It checks the same day as well as one day before and after.{% include post-link.html slug="caffeine-and-sleep" prefix=" If you wonder whether coffee is costing you sleep, our guide to " text="caffeine and sleep" suffix=" has a two-week test." %}
 
 The goal isn't to squeeze more out of every hour. It's to know when you're likely to feel your best, and to be gentler with yourself the rest of the time.

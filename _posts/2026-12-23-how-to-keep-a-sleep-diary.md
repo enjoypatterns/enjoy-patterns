@@ -56,7 +56,7 @@ Not usually, say the Consensus Sleep Diary's instructions, which also ask you no
 
 ## What else to note during the day
 
-The [NHS lists](https://www.nhs.uk/conditions/insomnia/) caffeine, alcohol, nicotine, stress, noise and shift work among the common causes of insomnia. A line in the evening covers whichever apply to you: your last coffee and when you had it, any alcohol, naps, exercise, medicines, and how stressed the day felt.
+The [NHS lists](https://www.nhs.uk/conditions/insomnia/) caffeine, alcohol, nicotine, stress, noise and shift work among the common causes of insomnia. A line in the evening covers whichever apply to you: your last coffee and when you had it, any alcohol, naps, exercise, medicines, and how stressed the day felt.{% include post-link.html slug="caffeine-and-sleep" prefix=" If you suspect the coffee, here's " text="how to find your own caffeine cut-off" suffix="." %}
 
 Screens are worth a line too: our other app's blog looked at [what studies found about phones before bed](https://nousoma.app/blog/2026/12/phone-before-bed/). If night sweats are what wake you, a [perimenopause symptom diary]({{ "/blog/2026/12/perimenopause-symptom-diary/" | relative_url }}) keeps them next to your periods.
 
